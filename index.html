@@ -339,6 +339,32 @@
   .visually-hidden {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);
   }
+
+  /* Classic calculator layout: preserve all content and behavior. */
+  :root { --slate:#203550; --slate-light:#194a87; --cyan:#2563eb; --cyan-dim:#eff6ff; --line:#d6dfe9; --font-display:system-ui,sans-serif; --font-body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+  body { background:#fff; }
+  h1,h2,h3,.display,.brand { font-family:var(--font-display); letter-spacing:normal; }
+  header.site { background:#fff; color:var(--slate); border-bottom:1px solid var(--line); }
+  header.site .wrap { flex-wrap:wrap; gap:12px; }
+  .brand,nav.site-nav a { color:var(--slate); }
+  nav.site-nav { flex-wrap:wrap; gap:12px 20px; }
+  .hero { background:#fff; color:var(--ink); padding:28px 0 26px; }
+  .hero h1 { color:var(--slate); font-size:clamp(1.65rem,3vw,2.25rem); line-height:1.2; }
+  .hero .eyebrow { font-family:var(--font-body); color:#52647a; letter-spacing:normal; text-transform:none; margin-bottom:8px; }
+  .hero p.lede { color:#435268; max-width:800px; font-size:1rem; margin-top:12px; }
+  .instrument { max-width:780px; margin:22px 0 0; box-shadow:0 2px 8px rgba(16,24,38,.07); border:1px solid var(--line); border-radius:8px; }
+  .tabs { background:#f2f5f9; border-bottom:1px solid var(--line); }
+  .tab-btn { color:#435268; font-family:var(--font-body); font-size:.88rem; font-weight:600; letter-spacing:normal; text-transform:none; }
+  .tab-btn:hover { color:#1d4ed8; }
+  .tab-btn.active { color:#1746a2; background:#fff; border-bottom-color:#2563eb; }
+  .tab-panel { padding:22px; }
+  .calc-btn { background:#2563eb; width:100%; min-height:46px; }
+  .calc-btn:hover { background:#1d4ed8; }
+  select,input[type=number] { min-height:44px; }
+  section.content { padding:30px 0; }
+  section.content .section-label { background:#edf3fa; color:#254a78; font-family:var(--font-body); text-transform:none; letter-spacing:normal; }
+  @media(max-width:640px){.wrap{padding:0 16px}.tab-btn{font-size:.78rem;padding:12px 6px}.tab-panel{padding:16px}.hero{padding-top:20px}}
+
 </style>
 </head>
 <body>
